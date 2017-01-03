@@ -9,7 +9,7 @@ Quantifier character:
 
 -   range
 
-{}  exactly match character example {6} 6 number of character
+{}  exactly match character Example {6} 6 number of character
 
 | is or  -- two branch in search.
 
@@ -21,4 +21,7 @@ i  Case incentive.
 
 $ End of string.
 
-\s*  avoid spaces  (you can add at beginning and at end of string search)  
+\s*  avoid spaces  (you can add at beginning and at end of string search) 
+
+
+ 
