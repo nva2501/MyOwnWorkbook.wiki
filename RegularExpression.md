@@ -14,3 +14,11 @@ Quantifier character:
 | is or  -- two branch in search.
 
 ()  club two branch together. 
+
+i  Case incentive.
+
+^ beginning of string
+
+$ End of string.
+
+\s*  avoid spaces  (you can add at beginning and at end of string search)  
