@@ -1,13 +1,12 @@
 Git Command & its help.
 
-
-Mastering GIT.
+**Mastering GIT.**
 
 Git has four Area.
 
 1. Stash
 2. Working Area
-3. Index
+3. Index### 
 4. repository. 
 
 The Repository is inside the .git folder under Working area. The .git folder has multiple folder inside one of them is objects which contains blob (Content Object), tree (directory) and commit related details.
@@ -95,4 +94,24 @@ git revert <HASH>: This will revert the commit, Git will create automatically op
 revert dosnt mean undo
 git commit --amend: to modifiled very latest commit
 git cherry-pick: get perticular commit from branch a to branch 2
+
+
+### Training Two: Configuring GIT:
+1. System level configuration: /etc/gitconfig
+      git config --system
+    
+2. user level : user.home/.config
+      git config --global
+3. repository level: inside git project repository .git/config
+      git config 
+
+git config --global --list
+git config --global help.autocorrect 1
+git config --global core.editor notepad++
+git config --global color.ui auto
+git config --global core.autocrlf true|false|input
+
+git config --unset 
+
+
 
