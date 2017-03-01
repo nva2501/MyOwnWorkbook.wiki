@@ -115,5 +115,17 @@ git config --unset
 
 
 
-=================
+============
 
+Auto completion for git
+
+wget https://github.com/git/git/blob/master/contrib/completion/git-completion.bash
+
+and then edit to your bash profile
+echo -e "\nsource ~/git-completion.bash" >> ~/.bash_profile
+
+Alias
+
+git config --global alias.cma "commit --all -m"
+
+git config --global  alias.qm '!git checkout $1;git merge @{-1}'  
