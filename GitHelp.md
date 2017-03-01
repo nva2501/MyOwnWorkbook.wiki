@@ -132,3 +132,4 @@ git config --global  alias.qm '!git checkout $1;git merge @{-1}'
 
 git config --global  alias.lg "log --pretty='%Cred%h%Creset |%C(blue)%d%Creset %s %Cgreen(%cr)%Creset %C(cyan)[%an]%Creset' --graph"
 
+git log --decorate --graph --oneline --pretty
